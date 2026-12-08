@@ -1,0 +1,11 @@
+joblib
+matplotlib
+numpy
+opencv-python-headless
+pandas
+scikit-learn
+seaborn
+timm
+torch
+torchvision
+pytorch-grad-cam
